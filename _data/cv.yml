@@ -5,7 +5,7 @@
       value: Mathias Bonde Jensen
     - name: Profile
       value: >
-        I perform well under pressure and can keep a calm head. I am quick to learn and always enthusiastic. I am a huge bundle of joy, always ready for fun and games, but I can also focus deeply when necessary.
+        Computer Science undergraduate focused on privacy and security, with a particular interest in differential privacy. I run my own self-hosted infrastructure and have a background in technical support, so I am used to staying calm and finding the actual cause when something breaks. I learn quickly, and I bring good humour to the people I work with.
     - name: Email
       value: contact@azur3x.org
 
@@ -15,6 +15,8 @@
     - title: Computer Science Bachelor (ongoing)
       institution: University of Southern Denmark
       year: 2024-present
+      description:
+        - "Upcoming bachelor project: privacy attacks on public data, and differential privacy as a defence"
     - title: HTX (Higher Technical Examination Programme)
       institution: EUC Syd - Sønderborg (Technical College)
       year: 2020-2023
